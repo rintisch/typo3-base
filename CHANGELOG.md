@@ -6,6 +6,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [3.4.10] - 2026-12-17
+### Changed
+- Lift to base image `nginx:1.31.11`.
+- 
 ## [3.4.9] - 2026-11-26
 ### Changed
 - Lift to base image `nginx:1.31.10`.
